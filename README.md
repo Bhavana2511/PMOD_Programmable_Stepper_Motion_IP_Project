@@ -110,6 +110,14 @@ The physical stepper motor operation was demonstrated on the Nexys 4 DDR FPGA bo
 
 [Watch Hardware Demonstration](hardware_results.mp4)
 
+Project Resources
+
+- [RTL Source Code](RTL/)
+- [Simulation Results](RTL/SIMULATION_RESULTS.pdf)
+- [FPGA Constraints](constraint.xdc)
+- [Hardware Demonstration Video](hardware_results.mp4)
+- [Implementation Metrics and Results](Stepper_Motor_Controller_Metrics_and_Results.pdf)
+
 10. Project Documentation
 
 The repository includes:
