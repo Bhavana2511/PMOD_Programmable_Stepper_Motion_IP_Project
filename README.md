@@ -110,7 +110,7 @@ The physical stepper motor operation was demonstrated on the Nexys 4 DDR FPGA bo
 
 [Watch Hardware Demonstration](hardware_results.mp4)
 
-Project Resources
+10. Project Resources
 
 - [RTL Source Code](RTL/)
 - [Simulation Results](RTL/SIMULATION_RESULTS.pdf)
@@ -118,7 +118,27 @@ Project Resources
 - [Hardware Demonstration Video](hardware_results.mp4)
 - [Implementation Metrics and Results](Stepper_Motor_Controller_Metrics_and_Results.pdf)
 
-10. Project Documentation
+11. Hardware Implementation and Results
+
+The programmable stepper motor controller was successfully implemented and tested on the Digilent Nexys 4 DDR FPGA board.
+
+Hardware Observations:
+
+The following operations were verified during hardware testing:
+
+a. Forward Rotation: The motor rotates in the forward direction.
+b. Reverse Rotation: The motor rotates in the reverse direction.
+c. Speed Control: Rotating the Pmod ENC rotary knob increases or decreases the motor speed across three selectable speed levels.
+d. Emergency Stop: Pressing the rotary encoder pushbutton immediately stops the motor.
+e. Direction Selection: The Pmod ENC slide switch is used to select between forward and reverse operating modes.
+
+12. Simulation Results
+
+The simulation results and verification report are available here:
+
+[Simulation_Results/SIMULATION_RESULTS.pdf]
+
+13. Project Documentation
 
 The repository includes:
 
@@ -128,14 +148,14 @@ The repository includes:
 - FPGA implementation metrics and hardware verification report.
 - Hardware demonstration video.
 
-11. Future Enhancements
+14. Future Enhancements
 
 - Additional programmable speed levels.
 - Enhanced motion-profile control.
 - Further optimization of FPGA resource utilization.
 - Improved timing constraint coverage.
 
-12. Author
+15. Author
 
 Bhavana
 
